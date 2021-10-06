@@ -1,3 +1,4 @@
+# R4DS 101
 Some of my favorite functions to start in R for Data Science! 🧑‍💻
 
 ### 1. `skim()` from {[skimr](https://github.com/ropensci/skimr)}
@@ -41,7 +42,7 @@ Patchwork provides rich support for arbitrarily complex layouts with full alignm
 
 ***
 
-Other core/essential functions:
+## Other core/essential functions:
 - `read_csv()`, `read_tsv()`, `read_delim()`;
 - `mutate()`;
 - `filter()`;
@@ -50,7 +51,7 @@ Other core/essential functions:
 - `pivot_wider()` and `pivot_longer()`;
 - `left_join()`, `inner_join()`, `full_join()`;
 
-For `ggplot()` functions:
+## For `ggplot()` functions:
 - `labs(x = ..., y = ..., title = ..., color = ...)`
 - `coord_flip()`
 - `scale_*_continuous(expand = c(0,0,0.1,0)`
