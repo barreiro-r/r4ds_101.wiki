@@ -1,5 +1,3 @@
-# Themes & Palettes
-
 ## Themes
 - [r default themes](https://ggplot2.tidyverse.org/reference/ggtheme.html)
 - [ggthemes](https://yutannihilation.github.io/allYourFigureAreBelongToUs/ggthemes/)
