@@ -1,0 +1,5 @@
+- [Extension Gallery](https://exts.ggplot2.tidyverse.org/gallery/);
+- [ggplot2 cheatsheet](https://github.com/rstudio/cheatsheets/blob/master/data-visualization-2.1.pdf);
+- {[formattable](https://github.com/renkun-ken/formattable)};
+- #TidyTuesday on [Twitter](twitter.com);
+- [ggplot Wizardry Hands-On](https://z3tt.github.io/OutlierConf2021/)
